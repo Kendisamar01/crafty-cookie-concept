@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>The Crafty Cookie — Custom cakes, cookies & cake pops</title>
+<meta name="description" content="Made-to-order cakes, cupcakes, sugar cookies and cake pops from Jennifer's kitchen. Pick up on Fridays. Order on Bakesy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,900&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --choc:#2b1a10; --choc2:#3d2617; --cream:#f7efe3; --paper:#fbf6ec;
+  --coral:#e2705f; --coral-deep:#c25444; --butter:#f2c14e; --ink:#2b1a10;
+  --line:rgba(43,26,16,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Karla',system-ui,sans-serif;background:var(--choc);color:var(--cream);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:'Fraunces',serif;font-weight:900;line-height:1.05;letter-spacing:-.01em}
+.kicker{font-family:'Karla',sans-serif;font-weight:700;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--butter)}
+/* top bar */
+.top{position:sticky;top:0;z-index:50;background:rgba(43,26,16,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(247,239,227,.12)}
+.top .wrap{display:flex;align-items:center;gap:14px;padding:10px 20px}
+.top img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid var(--coral)}
+.top .name{font-family:'Fraunces',serif;font-weight:600;font-size:1.05rem}
+.top .name small{display:block;font-family:'Karla',sans-serif;font-weight:500;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--butter)}
+.top .cta{margin-left:auto;background:var(--coral);color:#fff;text-decoration:none;font-weight:700;font-size:.85rem;padding:10px 18px;border-radius:999px;transition:transform .15s, background .15s}
+.top .cta:hover{background:var(--coral-deep);transform:translateY(-1px)}
+/* hero */
+.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;overflow:hidden}
+.hero .bg{position:absolute;inset:0;background:url('img/hero_teapot_pops.jpg') center/cover;filter:saturate(1.05)}
+.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,26,16,.25) 0%,rgba(43,26,16,.55) 45%,rgba(43,26,16,.95) 100%)}
+.hero .wrap{position:relative;padding:120px 20px 56px;width:100%}
+.hero h1{font-size:clamp(2.6rem,7.5vw,5.2rem);max-width:14ch;color:var(--cream)}
+.hero h1 em{font-style:italic;font-weight:400;color:var(--butter)}
+.hero p{margin-top:18px;max-width:52ch;font-size:1.05rem;color:rgba(247,239,227,.9)}
+.hero .btns{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:999px;font-size:.95rem;transition:transform .15s}
+.btn.solid{background:var(--coral);color:#fff}
+.btn.solid:hover{background:var(--coral-deep);transform:translateY(-2px)}
+.btn.ghost{border:1.5px solid rgba(247,239,227,.5);color:var(--cream)}
+.btn.ghost:hover{border-color:var(--cream)}
+.hero .scrolldown{position:absolute;right:24px;bottom:20px;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(247,239,227,.65);writing-mode:vertical-rl}
+/* section base */
+section{padding:76px 0}
+.dark{background:var(--choc)}
+.paper{background:var(--paper);color:var(--ink)}
+.paper .kicker{color:var(--coral-deep)}
+.sec-head{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:34px}
+.sec-head h2{font-size:clamp(1.9rem,4.5vw,3rem)}
+.sec-head .lede{font-size:.95rem;color:rgba(247,239,227,.75);max-width:46ch}
+.paper .sec-head .lede{color:rgba(43,26,16,.7)}
+/* friday counter */
+.counter-card{background:var(--choc2);border:1px solid rgba(247,239,227,.14);border-radius:22px;padding:34px 34px 30px;position:relative;overflow:hidden}
+.counter-card::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:repeating-linear-gradient(90deg,var(--coral) 0 14px,var(--butter) 14px 28px,var(--choc2) 28px 42px)}
+.counter-grid{display:grid;grid-template-columns:1fr;gap:22px}
+@media(min-width:760px){.counter-grid{grid-template-columns:1.1fr .9fr}}
+.counter-card .big{font-family:'Fraunces',serif;font-size:clamp(2.4rem,6vw,4.2rem);font-weight:900;color:var(--butter);line-height:1}
+.counter-card .sub{margin-top:8px;color:rgba(247,239,227,.85)}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.chip{font-size:.8rem;font-weight:700;padding:8px 14px;border-radius:999px;border:1.5px solid rgba(247,239,227,.35)}
+.chip.ok{border-color:var(--butter);color:var(--butter)}
+.chip.warn{border-color:var(--coral);color:#ffb3a6;background:rgba(226,112,95,.12)}
+.ticket{background:var(--cream);color:var(--ink);border-radius:14px;padding:22px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.ticket h4{font-family:'Fraunces',serif;font-size:1.05rem;margin-bottom:10px}
+.ticket ul{list-style:none;font-size:.9rem}
+.ticket li{padding:9px 0;border-bottom:1px dashed var(--line)}
+.ticket li:last-child{border:none}
+.ticket b{color:var(--coral-deep)}
+/* menu */
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px}
+.card{background:#fff;border-radius:18px;overflow:hidden;color:var(--ink);box-shadow:0 6px 24px rgba(20,10,4,.28);display:flex;flex-direction:column;transition:transform .18s}
+.card:hover{transform:translateY(-4px)}
+.card .ph{aspect-ratio:4/3;overflow:hidden;position:relative}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.card .tag{position:absolute;top:10px;left:10px;background:var(--choc);color:var(--butter);font-size:.62rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+.card .body{padding:16px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:1.02rem;font-weight:600}
+.card .price{font-family:'Fraunces',serif;font-weight:900;font-size:1.25rem;color:var(--coral-deep)}
+.card .cat{margin-top:auto;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(43,26,16,.55)}
+.addon-row{margin-top:26px;background:rgba(247,239,227,.07);border:1px dashed rgba(247,239,227,.25);border-radius:16px;padding:20px 22px}
+.addon-row h3{font-size:1rem;color:var(--butter);margin-bottom:10px}
+.addon-row ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:6px 22px;font-size:.92rem}
+.addon-row li span{color:var(--butter);font-weight:700}
+/* reviews */
+.quotes{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
+.quote{background:#fff;border-radius:16px;padding:22px;color:var(--ink);box-shadow:0 6px 20px rgba(20,10,4,.15)}
+.quote .stars{color:var(--butter);letter-spacing:2px;font-size:.9rem}
+.quote p{margin:10px 0 14px;font-size:.95rem}
+.quote .who{font-size:.8rem;font-weight:700}
+.quote .who small{display:block;font-weight:500;color:rgba(43,26,16,.55)}
+/* rules + about */
+.two-col{display:grid;gap:26px}
+@media(min-width:820px){.two-col{grid-template-columns:1fr 1fr}}
+.about-copy p{margin-bottom:14px;font-size:1rem;color:rgba(247,239,227,.88)}
+.about-copy .sig{font-family:'Fraunces',serif;font-style:italic;font-size:1.2rem;color:var(--butter)}
+.rules{list-style:none;counter-reset:r}
+.rules li{counter-increment:r;position:relative;padding:16px 0 16px 46px;border-bottom:1px solid rgba(247,239,227,.14);font-size:.95rem}
+.rules li:last-child{border:none}
+.rules li::before{content:counter(r,decimal-leading-zero);position:absolute;left:0;top:14px;font-family:'Fraunces',serif;font-weight:900;color:var(--coral);font-size:1.2rem}
+/* footer */
+footer{background:#1d110a;padding:56px 0 40px}
+.f-grid{display:grid;gap:28px}
+@media(min-width:760px){.f-grid{grid-template-columns:1.2fr 1fr}}
+footer .socials{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+footer .socials a{text-decoration:none;font-size:.85rem;font-weight:700;border:1.5px solid rgba(247,239,227,.35);padding:9px 16px;border-radius:999px;transition:border-color .15s}
+footer .socials a:hover{border-color:var(--coral);color:var(--butter)}
+footer .note{margin-top:30px;padding-top:20px;border-top:1px solid rgba(247,239,227,.12);font-size:.78rem;color:rgba(247,239,227,.55);max-width:70ch}
+footer .note b{color:rgba(247,239,227,.8)}
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <img src="img/logo.jpg" alt="The Crafty Cookie logo">
+    <div class="name">The Crafty Cookie<small>Made in her kitchen &middot; picked up on Fridays</small></div>
+    <a class="cta" href="https://bakesy.shop/b/the-crafty-cookie" target="_blank" rel="noopener">Order on Bakesy</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="bg" role="presentation"></div>
+  <div class="veil"></div>
+  <div class="wrap">
+    <div class="kicker">Custom cakes &middot; cupcakes &middot; sugar cookies &middot; cake pops</div>
+    <h1 style="margin-top:14px">Not a bakery. <em>One</em> baker, and every order is hers.</h1>
+    <p>The Crafty Cookie is Jennifer: mother, wife, Mimi, sugar artist. Cakes, cupcakes, printed cookies and cake pops, all made to order in one kitchen. No storefront, no delivery, no middle of the shelf. You tell her the theme, she makes it the only one.</p>
+    <div class="btns">
+      <a class="btn solid" href="https://bakesy.shop/b/the-crafty-cookie" target="_blank" rel="noopener">Browse &amp; order</a>
+      <a class="btn ghost" href="#counter">Know your Friday</a>
+    </div>
+  </div>
+  <div class="scrolldown">scroll</div>
+</section>
+
+<section class="dark" id="counter">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>The Friday counter</h2>
+      <p class="lede">Everything here is picked up in person, usually on a Friday, because the kitchen is closed on Saturdays. This little counter does the math the bakery actually runs on.</p>
+    </div>
+    <div class="counter-card rv">
+      <div class="counter-grid">
+        <div>
+          <div class="kicker" style="color:var(--butter)">Next pickup day</div>
+          <div class="big" id="friday-date">&mdash;</div>
+          <p class="sub" id="friday-sub"></p>
+          <div class="chips" id="friday-chips"></div>
+        </div>
+        <div class="ticket">
+          <h4>The order ticket, at a glance</h4>
+          <ul>
+            <li>Minimum order <b>$40</b> &middot; deposit <b>50%</b></li>
+            <li>Deposit within <b>48 hours</b> or the order auto-cancels</li>
+            <li>Balance due <b>1 week</b> before pickup</li>
+            <li>No rush fee if you order <b>2+ weeks</b> out (else <b>$10</b>)</li>
+            <li>Credit card adds <b>4%</b></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="menu">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>From the counter</h2>
+      <p class="lede">Real menu, real prices, straight from her Bakesy storefront. Photos are her own work.</p>
+    </div>
+    <div class="menu-grid rv">
+      <div class="card"><div class="ph"><span class="tag">Cakes</span><img src="img/wedge_cake.jpg" alt="Wedge cake" loading="lazy"></div><div class="body"><h3>Wedge Cake 16&Prime;</h3><div class="price">$75</div><div class="cat">~30 servings</div></div></div>
+      <div class="card"><div class="ph"><span class="tag">Cakes</span><img src="img/sheet_cake_9x13.jpg" alt="9x13 single layer cake" loading="lazy"></div><div class="body"><h3>9&times;13 Single Layer Cake</h3><div class="price">$70</div><div class="cat">Feeds a table</div></div></div>
+      <div class="card"><div class="ph"><span class="tag">Cakes</span><img src="img/barrel_cake_6in.jpg" alt="6 inch barrel cake" loading="lazy"></div><div class="body"><h3>6&Prime; Barrel Cake</h3><div class="price">$100</div><div class="cat">Party heights</div></div></div>
+      <div class="card"><div class="ph"><span class="tag">Cakes</span><img src="img/cake_6in_3layer.jpg" alt="6 inch three layer decorated cake" loading="lazy"></div><div class="body"><h3>6&Prime; 3-Layer Decorated</h3><div class="price">$75</div><div class="cat">Your theme, her art</div></div></div>
+      <div class="card"><div class="ph"><span class="tag">Cakes</span><img src="img/smash_cake.jpg" alt="First birthday smash cake" loading="lazy"></div><div class="body"><h3>First Birthday Smash Cake</h3><div class="price">$35</div><div class="cat">One year olds only</div></div></div>
+      <div class="card"><div class="ph"><span class="tag">Cupcakes</span><img src="img/xl_cupcake_cake.jpg" alt="XL cupcake cake" loading="lazy"></div><div class="body"><h3>XL Cupcake Cake (36)</h3><div class="price">$85</div><div class="cat">One pull-apart shape</div></div></div>
+      <div class="card"><div class="ph"><span class="tag">Cupcakes</span><img src="img/biscoff_cupcakes.jpg" alt="Biscoff cookie butter cupcakes" loading="lazy"></div><div class="body"><h3>Biscoff Cookie Butter</h3><div class="price">$45</div><div class="cat">Fan favorite</div></div></div>
+      <div class="card"><div class="ph"><span class="tag">Cupcakes</span><img src="img/strawberry_cupcakes.jpg" alt="Strawberry shortcake cupcakes" loading="lazy"></div><div class="body"><h3>Strawberry Shortcake</h3><div class="price">$45</div><div class="cat">Summer on a liner</div></div></div>
+      <div class="card"><div class="ph"><span class="tag">Cupcakes</span><img src="img/cookiesncream_cupcakes.jpg" alt="Cookies and cream cupcakes" loading="lazy"></div><div class="body"><h3>Cookies &amp; Cream</h3><div class="price">$45</div><div class="cat">Dozen</div></div></div>
+      <div class="card"><div class="ph"><span class="tag">Cookies</span><img src="img/printed_cookies.jpg" alt="Printed announcement cookies" loading="lazy"></div><div class="body"><h3>Printed Announcement Cookies</h3><div class="price">$50</div><div class="cat">Your news, on a cookie</div></div></div>
+      <div class="card"><div class="ph"><span class="tag">Cookies</span><img src="img/piped_cookies.jpg" alt="Piped sugar cookies" loading="lazy"></div><div class="body"><h3>Sugar Cookies, Piped</h3><div class="price">$55</div><div class="cat">From $50/dozen, 3 designs</div></div></div>
+      <div class="card"><div class="ph"><span class="tag">Cake pops</span><img src="img/cake_pops_dozen.jpg" alt="Cake pops by the dozen" loading="lazy"></div><div class="body"><h3>Cake Pops by the Dozen</h3><div class="price">$38</div><div class="cat">Starting at</div></div></div>
+      <div class="card"><div class="ph"><span class="tag">Cake pops</span><img src="img/dumpling_pop.jpg" alt="Dumpling cake pop" loading="lazy"></div><div class="body"><h3>Dumpling Cake Pop</h3><div class="price">$6</div><div class="cat">The one everyone asks about</div></div></div>
+    </div>
+    <div class="addon-row rv">
+      <h3>Also in the case</h3>
+      <ul>
+        <li>Cinnamon Rolls by the dozen <span>&middot; $40</span></li>
+        <li>Pepperoni Rolls by the dozen <span>&middot; $48</span></li>
+        <li>12&Prime; Cookie Cake <span>&middot; $40</span></li>
+        <li>Printed Crackers, box of ~48 <span>&middot; $20</span></li>
+        <li>Banana Pudding &middot; Lemon Blueberry &middot; Filled cupcakes <span>&middot; $45</span></li>
+        <li>Full Sheet Cake <span>&middot; $115</span> &middot; 1/2 Sheet <span>&middot; $85</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="voices">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>What the orders say</h2>
+      <p class="lede">Real reviews, verified orders, from her 245-rated storefront.</p>
+    </div>
+    <div class="quotes rv">
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Every cake, cookie, and snack we get from The Crafty Cookie &mdash; either personal orders, or from the shed &mdash; are fantastic!!! Taste is always amazing. Artistry is perfect!!&rdquo;</p><div class="who">Trish Tolliver<small>Verified order</small></div></div>
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;The wedding cake was absolutely beautiful and tasted just as amazing as it looked! Every detail was perfect, and the cake was moist, delicious, and full of flavor.&rdquo;</p><div class="who">Kelly Dawson<small>Verified order</small></div></div>
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Never disappointed, they are always too pretty to eat, and taste sooo amazing. If you haven't tried her almond cake you should. 10/10 recommend.&rdquo;</p><div class="who">Jozie<small>Verified order</small></div></div>
+      <div class="quote"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;The cake and icing were top notch, everything you'd want in a decorated cake. We got the photo topper, and it is not a chewy fondant. It's a crunchy, thin sugar sheet, and it was wonderful.&rdquo;</p><div class="who">Michelle<small>Verified order</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="rules" style="padding-top:0">
+  <div class="wrap">
+    <div class="two-col">
+      <div class="about-copy rv">
+        <div class="kicker">About the baker</div>
+        <h2 style="margin:12px 0 18px;font-size:clamp(1.7rem,3.5vw,2.4rem)">Mother. Wife. Mimi. Sugar artist.</h2>
+        <p>Every piece leaves one kitchen and one pair of hands, so no two orders are alike and nobody's picture gets copied exactly. Bring her your idea, a color, a theme, a truck, a dumpling, and it comes back as her own artwork.</p>
+        <p class="sig">&ldquo;Thank you for trying The Crafty Cookie.&rdquo;</p>
+      </div>
+      <div class="rv">
+        <div class="kicker" style="color:var(--butter)">The house rules</div>
+        <ol class="rules" style="margin-top:14px">
+          <li>Pickup only, at the kitchen. No delivery, ever.</li>
+          <li>Deposits are non-refundable, but with fair notice they roll onto another date.</li>
+          <li>Order 2+ weeks ahead and skip the $10 rush fee.</li>
+          <li>Pickup is typically Friday; the kitchen is closed on Saturday.</li>
+          <li>Each piece is her own art, not a copy of someone else's.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap f-grid">
+    <div>
+      <h2 style="font-size:clamp(1.6rem,3.5vw,2.2rem)">Ready when you are.</h2>
+      <p style="margin-top:10px;color:rgba(247,239,227,.75);max-width:44ch">Orders and messages live on her Bakesy storefront. Follow along on the socials for the week's work.</p>
+      <a class="btn solid" style="margin-top:18px" href="https://bakesy.shop/b/the-crafty-cookie" target="_blank" rel="noopener">Order on Bakesy</a>
+    </div>
+    <div>
+      <div class="kicker">Follow the cookie</div>
+      <div class="socials">
+        <a href="https://www.instagram.com/thecraftycokie72" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/thecraftycookie72" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.tiktok.com/@the_crafty_cookie" target="_blank" rel="noopener">TikTok</a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap note"><b>Unofficial concept.</b> This page is a design study built for a web-design contest. It is not the bakery's official site and is not affiliated with or endorsed by The Crafty Cookie. Photos and reviews are from the bakery's public Bakesy storefront at bakesy.shop/b/the-crafty-cookie, where all ordering happens.</div>
+</footer>
+
+<script>
+(function(){
+  // Friday pickup counter: next Friday, days out, rush status
+  var now=new Date(); var d=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  var delta=(5-d.getDay()+7)%7; if(delta===0) delta=0; // Friday today = today
+  var next=new Date(d); next.setDate(d.getDate()+delta);
+  var months=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  var label=delta===0 ? 'Today! (it is Friday)' : days[5]+', '+months[next.getMonth()]+' '+next.getDate();
+  document.getElementById('friday-date').textContent=label;
+  var chips=document.getElementById('friday-chips'), sub=document.getElementById('friday-sub');
+  if(delta===0){sub.textContent='Pickup day. Doors are open for the orders on the schedule.';chips.innerHTML='<span class="chip ok">Pickup day</span>';}
+  else{
+    var far=delta>=14;
+    sub.textContent='Ordering today puts you '+delta+' day'+(delta===1?'':'s')+' ahead of that pickup.';
+    chips.innerHTML='<span class="chip '+(far?'ok':'warn')+'">'+(far? 'Clear of the $10 rush fee':'Inside 2 weeks: $10 rush fee')+'</span><span class="chip ok">Closed on Saturdays</span>';
+  }
+  // reveal on scroll
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
